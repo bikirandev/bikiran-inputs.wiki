@@ -56,4 +56,3 @@ If you encounter any issues or have questions, feel free to:
 - Reach out in the [Discussions](https://github.com/bikirandev/7501NPM-Bikiran-Inputs/discussions)
 
 Happy coding! 🚀
-```
