@@ -47,7 +47,5 @@ Thank you for considering contributing to **Bikiran-Inputs**! We welcome all con
 ## 🛠 Reporting Issues
 If you find a bug or have a feature request, please [open an issue](https://github.com/bikirandev/7501NPM-Bikiran-Inputs/issues) and provide relevant details.
 
-## 🎯 Code of Conduct
-By participating in this project, you agree to abide by our [Code of Conduct](./CODE_OF_CONDUCT.md).
 
 We appreciate your contributions! 🚀
