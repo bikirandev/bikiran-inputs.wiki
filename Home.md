@@ -15,11 +15,8 @@ Welcome to the official wiki for **Bikiran-Inputs**! This documentation will gui
 ## 📖 Wiki Contents
 Click on a topic to learn more:
 - [Installation](./Installation.md) – How to install the package
-- [Getting Started](./Getting-Started.md) – Basic usage and setup
-- [Examples](./Examples.md) – Practical use cases
-- [Troubleshooting](./Troubleshooting.md) – Common issues and solutions
 - [Contributing](./Contributing.md) – How to contribute to the project
-- [Changelog](./Changelog.md) – Version history and updates
+
 
 
 ## 🛠 Usage
