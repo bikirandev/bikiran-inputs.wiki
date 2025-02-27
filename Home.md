@@ -1,4 +1,3 @@
-```markdown
 # Welcome to the Bikiran-Inputs Wiki 🎉
 
 Welcome to the official wiki for **Bikiran-Inputs**! This documentation will guide you through everything you need to know about using, configuring, and contributing to this package.
