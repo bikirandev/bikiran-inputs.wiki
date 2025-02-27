@@ -21,14 +21,6 @@ Click on a topic to learn more:
 - [Contributing](./Contributing.md) – How to contribute to the project
 - [Changelog](./Changelog.md) – Version history and updates
 
-## 🔧 Installation
-Install the package using npm or yarn:
-
-```sh
-npm install bik-inputs
-# OR
-yarn add bik-inputs
-```
 
 ## 🛠 Usage
 Here's a quick example:
