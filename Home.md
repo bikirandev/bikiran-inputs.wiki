@@ -42,9 +42,9 @@ Each component may have its own specific props, but the following are common acr
 Prop | Type | Description
 ---- | ---- | ---------
 label | string | label for the input field
-name | string | label for the input field
-formData | Record<string, any> | label for the input field
-onChange | (e: any) => void | label for the input field
+name | string | Input Name
+formData | Record<string, any> | Form data storage
+onChange | (e: any) => void | Change event handler	
 
 # Getting Started
 
