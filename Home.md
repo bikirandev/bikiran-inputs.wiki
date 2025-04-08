@@ -22,7 +22,7 @@ bik-inputs is a reusable, customizable, and accessible input component library f
 
 Each input type is available as an independent component:
 
-1. [AnimatedInputField]()
+1. [AnimatedInputField](https://github.com/bikirandev/bikiran-inputs/wiki/02.-Animated-Input-Field)
 2. [AnimatedSelectField]()
 3. [AnimatedTextField]()
 4. [CalculationInputField]()
