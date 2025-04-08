@@ -40,6 +40,7 @@ Each input type is available as an independent component:
 Each component may have its own specific props, but the following are common across many of them:
 
 Prop | Type | Description
+---- | ---- | ---------
 label | string | label for the input field
 name | string | label for the input field
 formData | Record<string, any> | label for the input field
