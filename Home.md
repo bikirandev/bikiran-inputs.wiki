@@ -1,55 +1,169 @@
-# Welcome to the Bikiran-Inputs Wiki 🎉
+# bik-inputs
 
-Welcome to the official wiki for **Bikiran-Inputs**! This documentation will guide you through everything you need to know about using, configuring, and contributing to this package.
+## Overview
 
-## 📌 About
-**Bikiran-Inputs** is a collection of reusable, customizable, and accessible input components for React applications. It supports multiple input types with various customizations, making form handling easier and more efficient.
+bik-inputs is a reusable, customizable, and accessible input component library for React applications. It supports multiple input types with built-in animations and enhanced UX features, styled using Tailwind CSS.
 
-## 🚀 Features
-- ✅ Reusable and customizable input components
-- ✅ Supports multiple input types
-- ✅ Accessible and easy to use
-- ✅ Tailwind CSS-based styling
-- ✅ Well-documented API
+⚠️ Important Note: This library uses Tailwind CSS for styling. To ensure proper theming, define primary and secondary color palettes (especially primary-700 and secondary-700) in your Tailwind configuration.
 
-## 📖 Wiki Contents
-Click on a topic to learn more:
-- [Installation](./Installation.md) – How to install the package
-- [Contributing](./Contributing.md) – How to contribute to the project
+## Features
 
+- Support for multiple input types (email, phone, date, OTP, etc.)
 
+- Animated labels and textareas
 
-## 🛠 Usage
-Here's a quick example:
+- Easily customizable via Tailwind CSS
 
-```tsx
-import React, { useState } from "react";
-import { AnimatedInputField } from "bik-inputs";
+- Validation and calculation-ready input fields
 
-const App = () => {
-  const [formData, setFormData] = useState<Record<string, string>>({});
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const { name, value } = e.target;
-    setFormData((prev) => ({ ...prev, [name]: value }));
-  };
-  return (
-    <AnimatedInputField
-      label="Username"
-      name="username"
-      formData={formData}
-      onChange={handleChange}
-    />
-  );
-};
+- Built-in accessibility support
 
-export default App;
+## Available Components
+
+Each input type is available as an independent component:
+
+1. [AnimatedInputField]()
+2. [AnimatedSelectField]()
+3. [AnimatedTextField]()
+4. [CalculationInputField]()
+5. [DateInputField]()
+6. [EmailInputField]()
+7. [InputField]()
+8. [OTPInputField]()
+9. [PhoneInputField]()
+10. [Select]()
+11. [UserSearchField]()
+12. [ValidationInputField]()
+
+## Props
+
+Each component may have its own specific props, but the following are common across many of them:
+
+Prop | Type | Description
+label | string | label for the input field
+name | string | label for the input field
+formData | Record<string, any> | label for the input field
+onChange | (e: any) => void | label for the input field
+
+# Getting Started
+
+## Installation
+
+Install the package via _npm_:
+
+```
+npm install @bikiran/inputs
+
 ```
 
-For detailed usage, check the [Getting Started](./Getting-Started.md) page.
+or via _yarn_:
 
-## 📬 Need Help?
-If you encounter any issues or have questions, feel free to:
-- Open an [issue](https://github.com/bikirandev/7501NPM-Bikiran-Inputs/issues)
-- Reach out in the [Discussions](https://github.com/bikirandev/7501NPM-Bikiran-Inputs/discussions)
+```
+yarn add @bikiran/inputs
 
-Happy coding! 🚀
+```
+
+## How It Works
+
+This package is designed to seamlessly inherit your project’s Tailwind CSS theme. It automatically uses your existing:
+
+- Primary/secondary colors
+- Font families
+- Spacing scale
+- Other design tokens
+
+No extra configuration is needed—just ensure your `tailwind.config.js` is properly set up.
+
+## Example
+
+Your `tailwind.config.js` should define colors using CSS variables like this:
+
+```
+theme: {
+  extend: {
+    colors: {
+      primary: {
+        DEFAULT: "var(--primary)",
+        50: "var(--primary-50)",
+        100: "var(--primary-100)",
+        200: "var(--primary-200)",
+        300: "var(--primary-300)",
+        500: "var(--primary-500)",
+        700: "var(--primary-700)",
+        900: "var(--primary-900)",
+      },
+      secondary: {
+        DEFAULT: "var(--secondary)",
+        50: "var(--secondary-50)",
+        100: "var(--secondary-100)",
+        300: "var(--secondary-300)",
+        500: "var(--secondary-500)",
+        700: "var(--secondary-700)",
+        900: "var(--secondary-900)",
+      },
+    },
+  },
+}
+
+```
+
+This setup allows all components to automatically inherit your color scheme across different shades.
+
+## Basic Usage
+
+1. Import Components
+
+```
+import {AnimatedInputField} from  "@bikiran/inputs"
+
+```
+
+## Documentation
+
+For complete documentation and usage examples, please see: [Components Documentation](https://github.com/bikirandev/bikiran-inputs/tree/main/src/document)
+
+Here's just the "How to Contribute" section in Markdown:
+
+## 🤝 How to Contribute
+
+We welcome contributions! To contribute to the package :
+
+1. Fork the repository and clone your fork locally.
+2. Create a new branch for your feature or bugfix:
+
+```
+git checkout -b my-feature-name
+
+```
+
+3. Make your changes in supporting files.
+4. If you’re adding a feature or behavior, consider updating the docs or usage example.
+5. Commit your changes:
+
+```
+git commit -m "feat: add awesome feature"
+```
+
+6.Push to your fork:
+
+```
+git push origin my-feature-name
+```
+
+7.Open a Pull Request with a clear title and description.
+
+## 🧪 Before submitting:
+
+- Run and test the component in your app.
+- Check for console errors or style breakages.
+- Use consistent naming and follow the existing code style.
+
+Thanks for your contribution! ❤️
+
+## License
+
+MIT License
+
+## Author
+
+Develop by [Bikiran](https://www.bikiran.com/)
