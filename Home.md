@@ -23,17 +23,17 @@ bik-inputs is a reusable, customizable, and accessible input component library f
 Each input type is available as an independent component:
 
 1. [AnimatedInputField](https://github.com/bikirandev/bikiran-inputs/wiki/02.-Animated-Input-Field)
-2. [AnimatedSelectField]()
-3. [AnimatedTextField]()
-4. [CalculationInputField]()
-5. [DateInputField]()
-6. [EmailInputField]()
-7. [InputField]()
-8. [OTPInputField]()
-9. [PhoneInputField]()
-10. [Select]()
-11. [UserSearchField]()
-12. [ValidationInputField]()
+2. [AnimatedSelectField](https://github.com/bikirandev/bikiran-inputs/wiki/04.-AnimatedSelect)
+3. [AnimatedTextField](https://github.com/bikirandev/bikiran-inputs/wiki/03.-Animated-Text-Area)
+4. [CalculationInputField](https://github.com/bikirandev/bikiran-inputs/wiki/05.-CalculationInputField)
+5. [DateInputField](https://github.com/bikirandev/bikiran-inputs/wiki/06.-DateInputField)
+6. [EmailInputField](https://github.com/bikirandev/bikiran-inputs/wiki/07.-EmailInputField)
+7. [InputField](https://github.com/bikirandev/bikiran-inputs/wiki/08.-Input-Field)
+8. [OTPInputField](https://github.com/bikirandev/bikiran-inputs/wiki/09.-OTP-Input-Field)
+9. [PhoneInputField](https://github.com/bikirandev/bikiran-inputs/wiki/10.-Phone-Input-Field)
+10. [Select](https://github.com/bikirandev/bikiran-inputs/wiki/11.-Select-Field)
+11. [UserSearchField](https://github.com/bikirandev/bikiran-inputs/wiki/12.-User-Search-Field)
+12. [ValidationInputField](https://github.com/bikirandev/bikiran-inputs/wiki/13.-Validation-Input-Field)
 
 ## Props
 
